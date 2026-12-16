@@ -1,0 +1,6 @@
+{
+  "name": "Agency Core OS",
+  "description": "Enterprise Operations Portal for digital marketing and creative agencies, modeled on IMBD Agency Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

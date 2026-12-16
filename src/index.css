@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  *, ::before, ::after {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+.font-serif-title {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Diagonal hatching for chart bars matching the reference image */
+.striped-bar {
+  background: repeating-linear-gradient(
+    45deg,
+    #333333,
+    #333333 4px,
+    #555555 4px,
+    #555555 8px
+  );
+}
+
+.striped-bar-light {
+  background: repeating-linear-gradient(
+    45deg,
+    #4a4a4a,
+    #4a4a4a 4px,
+    #717171 4px,
+    #717171 8px
+  );
+}
+
+/* Smooth custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d0c4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b5ada0;
+}
